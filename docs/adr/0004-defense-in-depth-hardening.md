@@ -18,7 +18,7 @@ developer's credentials in local-folder mode.
   text instead of throwing.
 - **Every response carries `X-Content-Type-Options`, `Referrer-Policy`, and
   `X-Frame-Options`** in addition to the WebMCP origin-isolation headers from
-  the Cloudflare Worker.
+  `public/_headers`.
 
 A Content-Security-Policy was considered and deferred: tldraw injects inline
 styles, so a useful policy needs measurement before it can be committed without

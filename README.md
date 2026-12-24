@@ -104,8 +104,8 @@ npm run build
 Live: [appstory.ivanideas.com](https://appstory.ivanideas.com) (also at [appstory.ivanyanez27.workers.dev](https://appstory.ivanyanez27.workers.dev))
 
 Deploy to Cloudflare Workers with `npm run deploy`. `wrangler.jsonc` serves the
-`dist/` directory as static assets, and `worker/index.ts` adds the five headers
-listed above to every response.
+`dist/` directory as static assets, and `public/_headers` adds the five headers
+listed above to every response. No Worker code runs.
 
 ## Testing with a real WebMCP agent
 
