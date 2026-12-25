@@ -1,0 +1,9 @@
+# Sent by Cloudflare with every static response, so no Worker has to run.
+# The first two are the WebMCP origin-isolation contract (PRD section 14); the
+# other three are defense in depth (docs/adr/0004).
+/*
+  Origin-Agent-Cluster: ?1
+  Permissions-Policy: tools=(self)
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
