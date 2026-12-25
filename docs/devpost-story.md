@@ -23,7 +23,7 @@ Every node and connection carries indexed evidence, evidence factors, an AI conf
 
 ## How I built it
 
-**Stack.** Vite, React 19, and TypeScript for the single-page app. [tldraw](https://tldraw.dev) for the canvas. [`use-webmcp-tool`](https://www.npmjs.com/package/use-webmcp-tool) to register tools on `document.modelContext`. `oxlint` and `vitest` for the quality gate. Cloudflare Workers for hosting, with a small worker that stamps security headers on every response.
+**Stack.** Vite, React 19, and TypeScript for the single-page app. [tldraw](https://tldraw.dev) for the canvas. [`use-webmcp-tool`](https://www.npmjs.com/package/use-webmcp-tool) to register tools on `document.modelContext`. `oxlint` and `vitest` for the quality gate. Cloudflare Workers static assets for hosting, with security headers set in `public/_headers`.
 
 **The canvas is a pure projection.** This was the key architecture decision. The canvas holds nothing a reader can change. The source of truth is a plain data structure — the accepted analysis — and a single function, `proposalToWorld`, projects it into tldraw shapes. On every load the app throws away the old canvas and rebuilds it from the domain data:
 
